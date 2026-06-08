@@ -1,0 +1,186 @@
+.shopify-experience-section {
+  position: relative;
+  z-index: 11;
+  width: 100%;
+  background: #000000;
+  padding: clamp(48px, 5.5vw, 72px) 0 clamp(48px, 5vw, 64px);
+  box-sizing: border-box;
+  overflow: hidden;
+  --experience-gap: 18px;
+  --experience-inset: max(16px, calc((100vw - 1280px) / 2 + 24px));
+}
+
+.shopify-experience-container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 16px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.shopify-experience-title {
+  margin: 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(26px, 3.2vw, 40px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  background: linear-gradient(90deg, #c8013b 0%, #ffffff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.shopify-experience-lead {
+  margin: clamp(12px, 1.5vw, 16px) auto 0;
+  max-width: 560px;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(13px, 1.25vw, 15px);
+  font-weight: 400;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.shopify-experience-scroll-wrap {
+  margin-top: clamp(28px, 3.5vw, 40px);
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  padding-left: var(--experience-inset);
+  padding-right: 0;
+  box-sizing: border-box;
+}
+
+.shopify-experience-scroll {
+  display: flex;
+  gap: var(--experience-gap);
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 4px;
+  scroll-snap-type: x proximity;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.shopify-experience-scroll::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.shopify-experience-card {
+  flex: 0 0 calc((100vw - var(--experience-inset) - 3 * var(--experience-gap)) / 3.5);
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: clamp(22px, 2.5vw, 28px) clamp(18px, 2vw, 22px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 14px;
+  background: rgba(18, 18, 18, 0.85);
+  box-sizing: border-box;
+}
+
+.shopify-experience-card-icon {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.shopify-experience-card-title {
+  margin: 0 0 12px;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(14px, 1.35vw, 16px);
+  font-weight: 700;
+  line-height: 1.35;
+  color: #ffffff;
+}
+
+.shopify-experience-card-desc {
+  margin: 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(12px, 1.1vw, 13px);
+  font-weight: 400;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.shopify-experience-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: clamp(28px, 3.5vw, 36px);
+  padding: 12px 24px;
+  border-radius: 8px;
+  background: #d4003e;
+  color: #ffffff;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(13px, 1.2vw, 15px);
+  font-weight: 500;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.shopify-experience-cta:hover {
+  background: #b80035;
+  transform: translateY(-1px);
+}
+
+.shopify-experience-cta-arrow {
+  font-size: 16px;
+  line-height: 1;
+}
+
+@media (min-width: 640px) {
+  .shopify-experience-container {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+@media (max-width: 900px) {
+  .shopify-experience-card {
+    flex: 0 0 calc((100vw - var(--experience-inset) - 2 * var(--experience-gap)) / 2.35);
+  }
+}
+
+@media (max-width: 639px) {
+  .shopify-experience-section {
+    --experience-inset: 16px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .shopify-experience-title {
+    font-size: clamp(22px, 6.5vw, 28px);
+  }
+
+  .shopify-experience-lead {
+    font-size: 13px;
+    max-width: 100%;
+  }
+
+  .shopify-experience-card {
+    flex: 0 0 calc((100vw - var(--experience-inset) - var(--experience-gap)) / 1.35);
+    padding: 20px 16px;
+  }
+
+  .shopify-experience-card-icon {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 12px;
+  }
+
+  .shopify-experience-cta {
+    width: 100%;
+    max-width: 320px;
+    font-size: 14px;
+  }
+}

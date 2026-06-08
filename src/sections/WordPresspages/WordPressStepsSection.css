@@ -1,0 +1,180 @@
+.wordpress-steps-section {
+  position: relative;
+  z-index: 11;
+  width: 100%;
+  background: #000000;
+  padding: clamp(48px, 5vw, 72px) 16px;
+  box-sizing: border-box;
+}
+
+.wordpress-steps-container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.wordpress-steps-title {
+  margin: 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(26px, 3.2vw, 40px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  background: linear-gradient(90deg, #c8013b 0%, #220108 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.wordpress-steps-lead {
+  margin: clamp(14px, 1.8vw, 20px) auto 0;
+  max-width: 820px;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(13px, 1.25vw, 15px);
+  font-weight: 400;
+  line-height: 1.6;
+  color: #ffffff;
+}
+
+.wordpress-steps-panel {
+  margin-top: clamp(28px, 3.5vw, 40px);
+  padding: clamp(24px, 3vw, 36px) clamp(20px, 2.5vw, 32px) clamp(28px, 3vw, 36px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 18px;
+  background: #0a0a0a;
+  box-sizing: border-box;
+}
+
+.wordpress-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 2.5vw, 32px) clamp(16px, 2vw, 24px);
+  text-align: left;
+}
+
+.wordpress-steps-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+}
+
+.wordpress-steps-item-icon-wrap {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  margin-top: 2px;
+}
+
+.wordpress-steps-item-icon {
+  width: 22px;
+  height: 22px;
+  display: block;
+  object-fit: contain;
+}
+
+.wordpress-steps-item-divider {
+  flex-shrink: 0;
+  width: 2px;
+  align-self: stretch;
+  min-height: 72px;
+  background: #ff0951;
+  border-radius: 1px;
+}
+
+.wordpress-steps-item-body {
+  min-width: 0;
+}
+
+.wordpress-steps-item-title {
+  margin: 0 0 8px;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(12px, 1.15vw, 14px);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #ff0951;
+}
+
+.wordpress-steps-item-desc {
+  margin: 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(11px, 1.05vw, 13px);
+  font-weight: 400;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.wordpress-steps-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: clamp(24px, 3vw, 32px);
+  padding: 12px 22px;
+  border-radius: 8px;
+  background: #d4003e;
+  color: #ffffff;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(12px, 1.1vw, 14px);
+  font-weight: 500;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.wordpress-steps-cta:hover {
+  background: #b80035;
+  transform: translateY(-1px);
+}
+
+.wordpress-steps-cta-arrow {
+  font-size: 16px;
+  line-height: 1;
+}
+
+@media (max-width: 768px) {
+  .wordpress-steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .wordpress-steps-item-divider {
+    min-height: 56px;
+  }
+
+  .wordpress-steps-panel {
+    padding: 20px 16px 24px;
+  }
+
+  .wordpress-steps-cta {
+    width: 100%;
+    max-width: none;
+    padding: 12px 16px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .wordpress-steps-title {
+    font-size: clamp(22px, 6.5vw, 28px);
+  }
+
+  .wordpress-steps-lead {
+    font-size: 13px;
+  }
+
+  .wordpress-steps-cta {
+    font-size: 12px;
+    line-height: 1.35;
+  }
+}
+
+@media (min-width: 640px) {
+  .wordpress-steps-section {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}

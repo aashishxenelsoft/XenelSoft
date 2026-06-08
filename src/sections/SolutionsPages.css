@@ -1,0 +1,9 @@
+.webdev-page-main {
+  overflow-x: clip;
+}
+
+@media (max-width: 639px) {
+  .webdev-page-main section {
+    scroll-margin-top: calc(var(--landing-navbar-height, 72px) + 12px);
+  }
+}

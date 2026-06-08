@@ -1,0 +1,196 @@
+.webdev-how-we-work-section {
+  position: relative;
+  z-index: 10;
+  background: #ffffff;
+  padding: clamp(32px, 4vw, 52px) 0 clamp(44px, 5vw, 60px);
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+.webdev-how-we-work-container {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+.webdev-how-we-work-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+  overflow: visible;
+}
+
+.webdev-how-we-work-intro {
+  max-width: 320px;
+  padding-left: clamp(12px, 2vw, 28px);
+}
+
+.webdev-how-we-work-title {
+  margin: 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(32px, 4.5vw, 48px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: #111111;
+}
+
+.webdev-how-we-work-subtitle {
+  margin: clamp(10px, 1.5vw, 14px) 0 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(14px, 1.4vw, 16px);
+  font-weight: 400;
+  line-height: 1.5;
+  color: #888888;
+}
+
+.webdev-how-we-work-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: clamp(18px, 2.5vw, 24px);
+  padding: 10px 20px;
+  border-radius: 10px;
+  background: #d4003e;
+  color: #ffffff;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.webdev-how-we-work-cta:hover {
+  background: #ba0036;
+  transform: translateY(-1px);
+}
+
+.webdev-how-we-work-divider {
+  display: none;
+}
+
+.webdev-how-we-work-cards-wrap {
+  min-width: 0;
+  overflow: visible;
+  padding-bottom: 8px;
+}
+
+.webdev-how-we-work-cards-track {
+  display: flex;
+  gap: clamp(16px, 2vw, 22px);
+  overflow-x: auto;
+  overflow-y: visible;
+  padding: 8px 20px 28px 4px;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 4px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.webdev-how-we-work-cards-track::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.webdev-how-we-work-card {
+  flex: 0 0 min(300px, 82vw);
+  scroll-snap-align: start;
+  padding: clamp(16px, 2vw, 20px);
+  border: 1px solid #ececec;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0px 16px 16px 0px #0000001a;
+  box-sizing: border-box;
+  margin-bottom: 4px;
+}
+
+.webdev-how-we-work-card-icon-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #d4003e 0%, #6e0020 100%);
+}
+
+.webdev-how-we-work-card-icon {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.webdev-how-we-work-card-title {
+  margin: clamp(12px, 1.5vw, 14px) 0 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(16px, 1.6vw, 18px);
+  font-weight: 700;
+  line-height: 1.25;
+  color: #111111;
+}
+
+.webdev-how-we-work-card-description {
+  margin: 8px 0 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(12px, 1.05vw, 13px);
+  font-weight: 400;
+  line-height: 1.5;
+  color: #888888;
+}
+
+@media (min-width: 640px) {
+  .webdev-how-we-work-container {
+    padding: 0 16px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .webdev-how-we-work-container {
+    padding: 0 24px;
+  }
+
+  .webdev-how-we-work-layout {
+    grid-template-columns: minmax(260px, 320px) 3px minmax(0, 1fr);
+    gap: clamp(24px, 3vw, 36px);
+    align-items: start;
+  }
+
+  .webdev-how-we-work-intro {
+    align-self: start;
+  }
+
+  .webdev-how-we-work-divider {
+    display: block;
+    width: 3px;
+    height: clamp(180px, 22vw, 240px);
+    align-self: center;
+    background: #d4003e;
+    opacity: 0.85;
+  }
+
+  .webdev-how-we-work-cards-wrap {
+    margin-right: -24px;
+    padding-right: 24px;
+    padding-bottom: 8px;
+  }
+
+  .webdev-how-we-work-cards-track {
+    padding: 8px 28px 32px 4px;
+  }
+
+  .webdev-how-we-work-card {
+    flex-basis: 320px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .webdev-how-we-work-card {
+    flex-basis: 340px;
+  }
+}

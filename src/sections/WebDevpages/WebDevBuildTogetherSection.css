@@ -1,0 +1,123 @@
+.webdev-build-together-section {
+  position: relative;
+  z-index: 12;
+  width: 100%;
+  overflow: hidden;
+  padding: clamp(56px, 7vw, 92px) 16px;
+  box-sizing: border-box;
+}
+
+.webdev-build-together-section--dark {
+  background: #000000;
+}
+
+.webdev-build-together-section--dark .webdev-build-together-title {
+  color: #ffffff;
+}
+
+.webdev-build-together-section--dark .webdev-build-together-subtitle {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.webdev-build-together-bg {
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+}
+
+.webdev-build-together-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.webdev-build-together-title {
+  margin: 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(28px, 4.2vw, 44px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: #111111;
+}
+
+.webdev-build-together-subtitle {
+  margin: 16px 0 0;
+  max-width: 620px;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(14px, 1.5vw, 18px);
+  font-weight: 400;
+  line-height: 1.55;
+  color: #333333;
+}
+
+.webdev-build-together-btn-wrap {
+  margin-top: 28px;
+}
+
+.webdev-build-together-btn-wrap .cta-join-btn {
+  min-width: 190px;
+  min-height: 44px;
+  padding: 0.5em 1.5em;
+  font-size: 15px;
+}
+
+@media (min-width: 640px) {
+  .webdev-build-together-section {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .webdev-build-together-section {
+    padding-top: clamp(64px, 6.5vw, 88px);
+    padding-bottom: clamp(64px, 6.5vw, 88px);
+  }
+
+  .webdev-build-together-subtitle {
+    margin-top: 18px;
+  }
+
+  .webdev-build-together-btn-wrap {
+    margin-top: 32px;
+  }
+}
+
+@media (max-width: 767px) {
+  .webdev-build-together-section {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .webdev-build-together-subtitle {
+    font-size: 14px;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .webdev-build-together-title {
+    font-size: clamp(22px, 6.5vw, 28px);
+  }
+
+  .webdev-build-together-btn-wrap {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .webdev-build-together-btn-wrap .cta-join-btn {
+    width: 100%;
+    max-width: 280px;
+    min-width: 0;
+    min-height: 44px;
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,128 @@
+.about-mvv-section {
+  position: relative;
+  z-index: 9;
+  background: #f3f3f3;
+  padding: 48px 10px 72px;
+  box-sizing: border-box;
+}
+
+.about-mvv-container {
+  width: 100%;
+  max-width: 1380px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.about-mvv-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.about-mvv-card {
+  background: #ffffff;
+  border-left: 4px solid #ba0036;
+  border-radius: 2px;
+  padding: clamp(14px, 1.6vw, 22px) clamp(24px, 2.6vw, 36px);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+  box-sizing: border-box;
+}
+
+.about-mvv-card--wide {
+  grid-column: 1 / -1;
+}
+
+.about-mvv-card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.about-mvv-card-icon {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.about-mvv-card-title {
+  margin: 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(15px, 1.4vw, 18px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  color: #111111;
+  text-transform: uppercase;
+}
+
+.about-mvv-card-body {
+  margin: 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(14px, 1.25vw, 16px);
+  font-weight: 400;
+  line-height: 1.5;
+  color: #4a4a4a;
+}
+
+.about-mvv-card-footer {
+  margin-top: 12px;
+}
+
+.about-mvv-card-divider {
+  margin: 0 0 12px;
+  border: none;
+  border-top: 1px solid #e0e0e0;
+}
+
+.about-mvv-card-quote {
+  margin: 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(12px, 1.1vw, 14px);
+  font-weight: 700;
+  line-height: 1.45;
+  color: #111111;
+}
+
+@media (min-width: 640px) {
+  .about-mvv-section {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .about-mvv-section {
+    padding: 56px 16px 88px;
+  }
+
+  .about-mvv-container {
+    max-width: 1220px;
+  }
+
+  .about-mvv-grid {
+    gap: 22px;
+  }
+}
+
+@media (min-width: 1536px) {
+  .about-mvv-container {
+    max-width: 1380px;
+  }
+}
+
+@media (max-width: 767px) {
+  .about-mvv-section {
+    padding-bottom: 56px;
+  }
+
+  .about-mvv-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .about-mvv-card--wide {
+    grid-column: auto;
+  }
+}

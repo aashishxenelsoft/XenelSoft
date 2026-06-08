@@ -1,0 +1,234 @@
+.explore-insights-section {
+  background: #ffffff;
+  padding: 48px 0 88px;
+  position: relative;
+  z-index: 19;
+}
+
+.explore-insights-container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 48px;
+  box-sizing: border-box;
+}
+
+.explore-insights-header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: end;
+  min-height: 0;
+  margin-bottom: 40px;
+  padding: 0 0 2px;
+  box-sizing: border-box;
+}
+
+.explore-insights-title {
+  grid-column: 2;
+  justify-self: center;
+  margin: 0;
+  text-align: center;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(32px, 3.4vw, 44px);
+  font-weight: 300;
+  line-height: 1.32;
+  letter-spacing: -0.02em;
+  color: #3a3a3a;
+}
+
+.explore-insights-title-soft {
+  font-weight: 300;
+  color: #4a4a4a;
+}
+
+.explore-insights-title-strong {
+  display: inline-block;
+  font-weight: 700;
+  line-height: 1.25;
+  padding-bottom: 0.06em;
+  background: linear-gradient(90deg, #ef1c5a 0%, #000000 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.explore-insights-view-all {
+  grid-column: 3;
+  justify-self: end;
+  align-self: end;
+  margin-inline-end: 18px;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: #111111;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.explore-insights-view-all:hover {
+  color: #000000;
+}
+
+.explore-insights-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+  align-items: stretch;
+}
+
+.explore-insight-card {
+  position: relative;
+  border-radius: 26px;
+  overflow: hidden;
+  min-height: 380px;
+  background: #1a1a1a;
+  display: flex;
+  flex-direction: column;
+}
+
+.explore-insight-card-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.explore-insight-card-img {
+  object-fit: cover;
+  filter: grayscale(100%);
+}
+
+.explore-insight-card-gradient {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.72) 0%,
+    rgba(0, 0, 0, 0.18) 38%,
+    rgba(0, 0, 0, 0.12) 55%,
+    rgba(0, 0, 0, 0.78) 100%
+  );
+}
+
+.explore-insight-card-body {
+  position: relative;
+  z-index: 2;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 26px 24px 72px;
+  min-height: 0;
+}
+
+.explore-insight-watermark {
+  position: absolute;
+  left: 50%;
+  top: 42%;
+  transform: translate(-50%, -50%);
+  width: 92%;
+  margin: 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(13px, 1.65vw, 18px);
+  font-weight: 300;
+  line-height: 1.35;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.14);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.explore-insight-card-text {
+  position: relative;
+  z-index: 1;
+}
+
+.explore-insight-card-heading {
+  margin: 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(16px, 1.35vw, 19px);
+  font-weight: 700;
+  line-height: 1.35;
+  color: #ffffff;
+}
+
+.explore-insight-card-sub {
+  margin: 10px 0 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.35;
+  color: #ffffff;
+}
+
+.explore-insight-read {
+  position: absolute;
+  left: 22px;
+  bottom: 22px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 36px;
+  min-width: 108px;
+  border-radius: 5px;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #ffffff;
+  background: #b2002d;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.explore-insight-read:hover {
+  background: #9a0026;
+}
+
+.explore-insight-read:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+@media (max-width: 1024px) {
+  .explore-insights-grid {
+    gap: 20px;
+  }
+
+  .explore-insight-card {
+    min-height: 340px;
+  }
+}
+
+@media (max-width: 900px) {
+  .explore-insights-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 0 0 36px;
+  }
+
+  .explore-insights-title {
+    grid-column: unset;
+    justify-self: unset;
+  }
+
+  .explore-insights-view-all {
+    grid-column: unset;
+    justify-self: unset;
+    align-self: unset;
+    margin-inline-end: 0;
+  }
+
+  .explore-insights-grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .explore-insight-card {
+    min-height: 360px;
+  }
+}

@@ -1,0 +1,262 @@
+.blog-hero-section {
+  background: #111111;
+  padding: 40px 18px 24px;
+  /* Exactly 18px gap on left and right */
+  box-sizing: border-box;
+  overflow: hidden;
+  position: relative;
+  z-index: 10;
+}
+
+.blog-hero-container {
+  width: 100%;
+  max-width: 100%;
+  /* Spans full width */
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* Widescreen Hero Card as shown in the screenshot */
+.blog-hero-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 24px;
+  overflow: hidden;
+  min-height: 520px;
+  /* Increased height for a more premium look */
+  border: 2px solid transparent;
+  /* Cross-browser compatible gradient border with rounded corners */
+  background-image: linear-gradient(#0d131a, #0d131a), linear-gradient(3.17deg, #E20747 2.44%, #000000 72.28%);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  box-sizing: border-box;
+  cursor: pointer;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6), 0 0 25px rgba(239, 28, 90, 0.1);
+  transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+
+
+.blog-hero-card-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.blog-hero-card-img {
+  object-fit: cover;
+  opacity: 0.9;
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+
+
+/* Premium overlay to transition from darker left/bottom to green image */
+.blog-hero-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(95deg,
+      rgba(11, 17, 22, 0.95) 0%,
+      rgba(11, 17, 22, 0.85) 45%,
+      rgba(11, 17, 22, 0.5) 100%);
+  pointer-events: none;
+}
+
+/* Aligner that aligns content perfectly with the navbar */
+.blog-hero-card-content-aligner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 0 24px;
+}
+
+.blog-hero-card-content {
+  position: relative;
+  z-index: 1;
+  padding: 48px 24px 48px 0;
+  /* Align perfectly with navbar logo/content */
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: center;
+  box-sizing: border-box;
+  max-width: 820px;
+}
+
+/* Simple, sleek breadcrumb at the top-left */
+.blog-hero-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 48px;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.blog-hero-breadcrumb-link {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.blog-hero-breadcrumb-link:hover {
+  color: #ef1c5a;
+}
+
+.blog-hero-breadcrumb-separator {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.blog-hero-breadcrumb-current {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.blog-hero-card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Category Tag as shown in screenshot */
+.blog-hero-card-tag {
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 24px;
+}
+
+/* Bold white main title from screenshot */
+.blog-hero-title {
+  margin: 0 0 20px;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(24px, 3vw, 42px);
+  font-weight: 700;
+  line-height: 1.25;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+/* Description from screenshot */
+.blog-hero-description {
+  margin: 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.75);
+  max-width: 720px;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Big white arrow key on the right side of the banner as in the screenshot */
+.blog-hero-arrow-wrapper {
+  position: relative;
+  z-index: 1;
+  padding-right: 0;
+  /* Align perfectly with navbar right button edge */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@keyframes arrow-bounce-horizontal {
+
+  0%,
+  100% {
+    transform: translateX(-20px);
+    /* Start at Leftmost position */
+  }
+
+  50% {
+    transform: translateX(20px);
+    /* Move smoothly to Rightmost position (700ms mark) */
+  }
+}
+
+.blog-hero-arrow-icon {
+  width: clamp(90px, 10vw, 130px);
+  /* Increased width */
+  height: clamp(32px, 4vw, 48px);
+  /* Decreased height */
+  object-fit: contain;
+  /* Keep original aspect ratio without distortion */
+  animation: arrow-bounce-horizontal 1.4s ease-in-out infinite;
+  /* Continuous double-nudge and rest cycle */
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Mobile & Tablet Responsive Adaptations */
+@media (max-width: 1535px) {
+  .blog-hero-card-content-aligner {
+    max-width: 1100px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .blog-hero-card {
+    min-height: auto;
+  }
+
+  .blog-hero-card-content-aligner {
+    padding: 0 24px;
+  }
+
+  .blog-hero-card-content {
+    padding: 36px 20px 36px 0;
+  }
+
+  .blog-hero-arrow-wrapper {
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .blog-hero-section {
+    padding: 24px 18px 16px;
+    /* Exactly 18px gap on left and right on mobile */
+  }
+
+  .blog-hero-card {
+    border-radius: 16px;
+  }
+
+  .blog-hero-card-content-aligner {
+    grid-template-columns: 1fr;
+    padding: 0;
+  }
+
+  .blog-hero-card-content {
+    padding: 32px 24px;
+  }
+
+  .blog-hero-breadcrumb {
+    margin-bottom: 32px;
+  }
+
+  .blog-hero-arrow-wrapper {
+    padding: 0 24px 32px;
+    justify-content: flex-start;
+  }
+
+  .blog-hero-arrow-icon {
+    width: 80px;
+    height: 32px;
+    object-fit: contain;
+  }
+
+
+}

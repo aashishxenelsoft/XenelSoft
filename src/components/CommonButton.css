@@ -1,0 +1,27 @@
+.common-btn {
+  width: 255px;
+  height: 51px;
+  border-radius: 100px;
+  padding: 2px;
+  border: 2px solid #2a000c;
+  cursor: pointer;
+  opacity: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #ba0036;
+  transition: transform 0.2s ease;
+}
+
+.common-btn:hover {
+  transform: translateY(-1px);
+}
+
+.common-btn-text {
+  color: #ffffff;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1;
+}

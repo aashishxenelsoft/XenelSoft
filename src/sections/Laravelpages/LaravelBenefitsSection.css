@@ -1,0 +1,186 @@
+.laravel-benefits-section {
+  position: relative;
+  z-index: 11;
+  width: 100%;
+  background: #ffffff;
+  padding: clamp(40px, 4vw, 56px) 16px clamp(44px, 4.5vw, 60px);
+  box-sizing: border-box;
+}
+
+.laravel-benefits-container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.laravel-benefits-title {
+  margin: 0 0 clamp(16px, 2vw, 22px);
+  text-align: center;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(28px, 3.2vw, 40px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  background: linear-gradient(90deg, #c8013b 0%, #220108 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.laravel-benefits-intro {
+  margin: 0 auto clamp(28px, 3vw, 36px);
+  max-width: 820px;
+  text-align: center;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(13px, 1.3vw, 15px);
+  font-weight: 400;
+  line-height: 1.6;
+  color: #4a4a4a;
+}
+
+.laravel-benefits-subtitle {
+  margin: 0 0 clamp(22px, 2.5vw, 30px);
+  text-align: center;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(24px, 2.8vw, 34px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: #220108;
+}
+
+.laravel-benefits-subtitle-accent {
+  color: #d4003e;
+}
+
+.laravel-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(12px, 1.5vw, 18px);
+}
+
+.laravel-benefits-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: clamp(14px, 1.6vw, 18px) clamp(14px, 1.6vw, 16px);
+  border: 1px solid #f3c4d4;
+  border-radius: 12px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.laravel-benefits-card-icon-wrap {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+}
+
+.laravel-benefits-card-icon {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  display: block;
+}
+
+.laravel-benefits-card-body {
+  min-width: 0;
+}
+
+.laravel-benefits-card-title {
+  margin: 0 0 6px;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(12px, 1.2vw, 13px);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #1a1a1a;
+}
+
+.laravel-benefits-card-desc {
+  margin: 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(12px, 1.15vw, 13px);
+  font-weight: 400;
+  line-height: 1.5;
+  color: #5c5c5c;
+}
+
+.laravel-benefits-footer {
+  margin: clamp(28px, 3vw, 40px) auto 0;
+  max-width: 820px;
+  text-align: center;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(12px, 1.25vw, 14px);
+  font-weight: 400;
+  line-height: 1.55;
+  color: #4a4a4a;
+}
+
+.laravel-benefits-cta-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: clamp(22px, 2.5vw, 30px);
+}
+
+.laravel-benefits-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 180px;
+  height: 44px;
+  padding: 0 24px;
+  border-radius: 8px;
+  background: #d4003e;
+  color: #ffffff;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.laravel-benefits-cta:hover {
+  transform: translateY(-1px);
+  background: #b80035;
+}
+
+@media (min-width: 640px) {
+  .laravel-benefits-section {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+@media (max-width: 900px) {
+  .laravel-benefits-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 901px) {
+  .laravel-benefits-container {
+    max-width: 1000px;
+  }
+}
+
+@media (max-width: 560px) {
+  .laravel-benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .laravel-benefits-title,
+  .laravel-benefits-subtitle {
+    font-size: clamp(22px, 6.5vw, 28px);
+  }
+
+  .laravel-benefits-cta {
+    width: 100%;
+    max-width: 320px;
+    font-size: 14px;
+  }
+}

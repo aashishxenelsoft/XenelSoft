@@ -1,0 +1,198 @@
+.webdev-related-services-section {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  overflow: hidden;
+  padding: clamp(40px, 5vw, 64px) 16px;
+  box-sizing: border-box;
+}
+
+.webdev-related-services-bg-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.webdev-related-services-bg {
+  object-fit: cover;
+  object-position: center;
+}
+
+.webdev-related-services-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(8, 18, 22, 0.72) 0%,
+    rgba(8, 18, 22, 0.85) 50%,
+    rgba(8, 18, 22, 0.9) 100%
+  );
+  pointer-events: none;
+}
+
+.webdev-related-services-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 8px;
+  box-sizing: border-box;
+}
+
+.webdev-related-services-header {
+  max-width: 620px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.webdev-related-services-title {
+  margin: 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(24px, 3.2vw, 34px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+.webdev-related-services-subtitle {
+  margin: clamp(8px, 1.5vw, 12px) 0 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(13px, 1.3vw, 15px);
+  font-weight: 400;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.webdev-related-services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(12px, 2vw, 18px);
+  margin-top: clamp(24px, 3vw, 36px);
+}
+
+.webdev-related-services-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: clamp(16px, 2vw, 22px);
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+}
+
+.webdev-related-services-card-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.webdev-related-services-icon-wrap {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+}
+
+.webdev-related-services-icon {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.webdev-related-services-card-title {
+  margin: 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(15px, 1.5vw, 18px);
+  font-weight: 700;
+  line-height: 1.25;
+  color: #111111;
+}
+
+.webdev-related-services-card-desc {
+  margin: 0;
+  flex: 1;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(11px, 1.1vw, 13px);
+  font-weight: 400;
+  line-height: 1.55;
+  color: #555555;
+}
+
+.webdev-related-services-card-link {
+  align-self: flex-start;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  color: #d4003e;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.webdev-related-services-card-link:hover {
+  color: #d4003e;
+  opacity: 0.9;
+}
+
+.webdev-related-services-load-more {
+  display: block;
+  margin: clamp(20px, 3vw, 28px) auto 0;
+  padding: 10px 26px;
+  border: 2px solid #ffffff;
+  border-radius: 8px;
+  background: transparent;
+  color: #ffffff;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.webdev-related-services-load-more:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+@media (min-width: 768px) {
+  .webdev-related-services-section {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .webdev-related-services-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .webdev-related-services-container {
+    max-width: 1000px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .webdev-related-services-container {
+    max-width: 980px;
+    padding: 0 24px;
+  }
+}
+
+@media (min-width: 1536px) {
+  .webdev-related-services-container {
+    max-width: 1100px;
+  }
+}
+
+@media (max-width: 767px) {
+  .webdev-related-services-card-head {
+    align-items: flex-start;
+  }
+}

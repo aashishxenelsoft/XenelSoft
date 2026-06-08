@@ -1,0 +1,122 @@
+.shopify-trusted-section {
+  position: relative;
+  z-index: 11;
+  width: 100%;
+  min-height: clamp(220px, 26vw, 300px);
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.shopify-trusted-bg-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.shopify-trusted-bg {
+  object-fit: cover;
+  object-position: right center;
+}
+
+.shopify-trusted-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    #000000 0%,
+    #000000 28%,
+    rgba(0, 0, 0, 0.92) 42%,
+    rgba(0, 0, 0, 0.55) 58%,
+    rgba(0, 0, 0, 0.15) 78%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+.shopify-trusted-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  min-height: clamp(220px, 26vw, 300px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: clamp(32px, 4vw, 48px) clamp(16px, 3vw, 36px);
+  box-sizing: border-box;
+}
+
+.shopify-trusted-title {
+  margin: 0;
+  max-width: min(480px, 92vw);
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(22px, 2.8vw, 36px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+.shopify-trusted-title-accent {
+  color: #ff0951;
+}
+
+.shopify-trusted-desc {
+  margin: clamp(10px, 1.4vw, 14px) 0 0;
+  max-width: min(440px, 90vw);
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(12px, 1.15vw, 14px);
+  font-weight: 400;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+@media (min-width: 640px) {
+  .shopify-trusted-container {
+    padding-left: clamp(20px, 3vw, 40px);
+    padding-right: clamp(20px, 3vw, 36px);
+  }
+}
+
+@media (max-width: 768px) {
+  .shopify-trusted-section {
+    min-height: clamp(200px, 42vw, 260px);
+  }
+
+  .shopify-trusted-container {
+    min-height: clamp(200px, 42vw, 260px);
+    padding: 28px 16px;
+  }
+
+  .shopify-trusted-bg {
+    object-position: 75% center;
+  }
+
+  .shopify-trusted-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.92) 0%,
+      rgba(0, 0, 0, 0.78) 55%,
+      rgba(0, 0, 0, 0.45) 100%
+    );
+  }
+
+  .shopify-trusted-title {
+    max-width: 100%;
+    font-size: clamp(20px, 6vw, 28px);
+  }
+
+  .shopify-trusted-desc {
+    max-width: 100%;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .shopify-trusted-section,
+  .shopify-trusted-container {
+    min-height: 220px;
+  }
+}

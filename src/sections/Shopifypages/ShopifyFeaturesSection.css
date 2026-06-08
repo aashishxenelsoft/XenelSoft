@@ -1,0 +1,123 @@
+.shopify-features-section {
+  position: relative;
+  z-index: 11;
+  width: 100%;
+  background: #ffffff;
+  padding: clamp(40px, 4vw, 56px) 16px clamp(44px, 4.5vw, 60px);
+  box-sizing: border-box;
+}
+
+.shopify-features-container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.shopify-features-title {
+  margin: 0 0 clamp(24px, 3vw, 34px);
+  text-align: center;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(32px, 3.6vw, 44px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: #e91e63;
+}
+
+.shopify-features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(12px, 1.5vw, 18px);
+}
+
+.shopify-features-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: clamp(14px, 1.6vw, 18px) clamp(14px, 1.6vw, 16px);
+  border: 1px solid #f3c4d4;
+  border-radius: 12px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.shopify-features-card-icon-wrap {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+}
+
+.shopify-features-card-icon {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  display: block;
+}
+
+.shopify-features-card-body {
+  min-width: 0;
+}
+
+.shopify-features-card-title {
+  margin: 0 0 6px;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(12px, 1.2vw, 13px);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #1a1a1a;
+}
+
+.shopify-features-card-desc {
+  margin: 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(12px, 1.15vw, 13px);
+  font-weight: 400;
+  line-height: 1.5;
+  color: #5c5c5c;
+}
+
+.shopify-features-footer {
+  margin: clamp(28px, 3vw, 40px) auto 0;
+  max-width: 820px;
+  text-align: center;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(12px, 1.25vw, 14px);
+  font-weight: 400;
+  line-height: 1.55;
+  color: #4a4a4a;
+}
+
+@media (min-width: 640px) {
+  .shopify-features-section {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+@media (max-width: 900px) {
+  .shopify-features-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 901px) {
+  .shopify-features-container {
+    max-width: 1000px;
+  }
+}
+
+@media (max-width: 560px) {
+  .shopify-features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .shopify-features-card {
+    gap: 12px;
+  }
+
+  .shopify-features-title {
+    font-size: clamp(26px, 7vw, 34px);
+  }
+}

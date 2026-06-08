@@ -1,0 +1,341 @@
+.about-innovation-section {
+  position: relative;
+  z-index: 8;
+  background: #ffffff;
+  padding: clamp(48px, 6vw, 80px) 0 0 clamp(10px, 2vw, 24px);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.about-innovation-section::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: clamp(96px, 14vw, 180px);
+  background: linear-gradient(to top,
+      rgba(0, 0, 0, 0.92) 0%,
+      rgba(0, 0, 0, 0.72) 30%,
+      rgba(0, 0, 0, 0.42) 55%,
+      rgba(0, 0, 0, 0.12) 80%,
+      rgba(0, 0, 0, 0) 100%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.about-innovation-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1380px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.about-innovation-heading {
+  margin: 0 0 clamp(28px, 4vw, 48px);
+  text-align: center;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(28px, 4.2vw, 52px);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.about-innovation-heading-bold {
+  font-weight: 700;
+  color: #111111;
+}
+
+.about-innovation-heading-light {
+  font-weight: 400;
+  color: #3d3d3d;
+}
+
+/* main stage */
+.about-innovation-stage {
+  display: flex;
+  width: 100%;
+  height: 78vh;
+  min-height: 460px;
+  max-height: 740px;
+  align-items: stretch;
+  box-sizing: border-box;
+}
+
+/* Left 30% — photo vertically centered */
+.about-innovation-photo-col {
+  flex: 0 0 30%;
+  width: 30%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-right: clamp(12px, 2vw, 28px);
+  box-sizing: border-box;
+}
+
+.about-innovation-photo-img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 14px;
+  object-fit: cover;
+  transform: translateY(clamp(-20px, -3vh, -40px));
+}
+
+/* Right 70% — stairs bottom-right, text above */
+.about-innovation-timeline-col {
+  flex: 0 0 70%;
+  width: 70%;
+  height: 100%;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.about-innovation-stairs-wrap {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  line-height: 0;
+  font-size: 0;
+  z-index: 1;
+}
+
+.about-innovation-stairs-wrap>span {
+  display: block !important;
+  line-height: 0 !important;
+}
+
+.about-innovation-stairs-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+}
+
+.about-innovation-milestones {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.about-innovation-milestone {
+  position: absolute;
+  text-align: center;
+  max-width: 168px;
+  transform: translateX(-50%);
+}
+
+.about-innovation-milestone-title {
+  margin: 0 0 6px;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(12px, 1.05vw, 15px);
+  font-weight: 700;
+  line-height: 1.25;
+  color: #111111;
+}
+
+.about-innovation-milestone-text {
+  margin: 0;
+  font-family: var(--font-manrope), sans-serif;
+  font-size: clamp(10px, 0.85vw, 12px);
+  font-weight: 400;
+  line-height: 1.45;
+  color: #5a5a5a;
+}
+
+.about-innovation-milestone--1 {
+  left: 11%;
+  bottom: 46%;
+  max-width: 150px;
+}
+
+.about-innovation-milestone--2 {
+  left: 30%;
+  bottom: 52%;
+  max-width: 158px;
+}
+
+.about-innovation-milestone--3 {
+  left: 49%;
+  bottom: 60%;
+  max-width: 162px;
+}
+
+.about-innovation-milestone--4 {
+  left: 68%;
+  bottom: 70%;
+  max-width: 166px;
+}
+
+.about-innovation-milestone--5 {
+  left: 87%;
+  bottom: 82%;
+  max-width: 172px;
+}
+
+@media (min-width: 640px) {
+  .about-innovation-section {
+    padding-left: 16px;
+  }
+}
+
+@media (min-width: 901px) {
+  .about-innovation-timeline-col {
+    flex: 1 1 auto;
+    width: auto;
+    margin-right: calc(50% - 50vw);
+  }
+
+  .about-innovation-photo-col {
+    flex: 0 0 30%;
+    width: 30%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .about-innovation-section {
+    padding-left: 24px;
+  }
+
+  .about-innovation-container {
+    max-width: 1220px;
+  }
+
+  .about-innovation-milestone--1 {
+    bottom: 47%;
+  }
+
+  .about-innovation-milestone--2 {
+    bottom: 53%;
+  }
+
+  .about-innovation-milestone--3 {
+    bottom: 61%;
+  }
+
+  .about-innovation-milestone--4 {
+    bottom: 71%;
+  }
+
+  .about-innovation-milestone--5 {
+    bottom: 83%;
+  }
+}
+
+@media (min-width: 1536px) {
+  .about-innovation-container {
+    max-width: 1380px;
+  }
+}
+
+@media (max-width: 900px) {
+  .about-innovation-stage {
+    flex-direction: column;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    gap: 28px;
+    align-items: stretch;
+  }
+
+  .about-innovation-photo-col {
+    flex: none;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    padding-right: 0;
+  }
+
+  .about-innovation-photo-img {
+    max-width: 380px;
+    transform: translateY(clamp(-12px, -2vh, -24px));
+  }
+
+  .about-innovation-timeline-col {
+    flex: none;
+    width: 100%;
+    margin-right: 0;
+    height: auto;
+    position: relative;
+  }
+
+  .about-innovation-stairs-wrap {
+    display: none;
+  }
+
+  .about-innovation-milestones {
+    position: relative;
+    inset: auto;
+    height: auto;
+    width: 100%;
+    pointer-events: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    padding: 16px 12px 16px 28px;
+    box-sizing: border-box;
+  }
+
+  .about-innovation-milestones::before {
+    content: "";
+    position: absolute;
+    left: 8px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: #ba0036;
+  }
+
+  .about-innovation-milestone {
+    position: relative;
+    left: auto !important;
+    bottom: auto !important;
+    transform: none !important;
+    max-width: none !important;
+    text-align: left;
+    padding-left: 20px;
+    box-sizing: border-box;
+  }
+
+  .about-innovation-milestone::before {
+    content: "";
+    position: absolute;
+    left: -17px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #ba0036;
+    border: 2px solid #ffffff;
+    z-index: 2;
+  }
+
+  .about-innovation-milestone-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #111111;
+  }
+
+  .about-innovation-milestone-text {
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: #5a5a5a;
+  }
+}
+
+@media (max-width: 520px) {
+  .about-innovation-photo-img {
+    max-width: min(100%, 300px);
+  }
+}
